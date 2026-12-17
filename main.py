@@ -1,7 +1,7 @@
 """Your Pillow Texts You at Midnight -- a make.fun bounty entry.
 
 Writes one single line to entry.txt in the output directory
-(1-140 characters, the bounty gate). The same bytes are written
+(1-140 characters, the bounty gate). Identical bytes are written
 on every run.
 
 The pillow texts like only a pillow could: it has absorbed the drool, heard the dream, and knows the midnight exam panic is years out of date. One specific complaint, a clean last beat, and the closing period snaps it shut.
