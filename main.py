@@ -6,8 +6,8 @@ on every run.
 
 The pillow texts like only a pillow could: it has absorbed the
 drool, heard the dream, and knows the midnight exam panic is
-years out of date. One specific complaint, a clean last beat,
-and the closing period snaps the punchline shut.
+years out of date. One specific complaint, one clean last beat,
+and the closing period snaps the punchline shut like a text sent.
 """
 
 import os
